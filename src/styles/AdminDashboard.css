@@ -1,0 +1,104 @@
+.admin-dashboard{
+    padding:40px;
+    background:#f8f9fc;
+    min-height:100vh;
+}
+
+.admin-dashboard h1{
+    color:#ff1493;
+    margin-bottom:30px;
+}
+
+.stats-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.stat-card{
+    background:white;
+    border-radius:15px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.stat-card:hover{
+    transform:translateY(-5px);
+}
+
+.stat-card h2{
+    font-size:35px;
+}
+
+.stat-card h3{
+    margin:15px 0;
+    color:#ff1493;
+}
+
+.revenue h3{
+    color:green;
+}
+
+.section-title{
+    margin-top:45px;
+    margin-bottom:20px;
+}
+
+.action-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.action-grid button{
+    padding:20px;
+    font-size:18px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    background:#ff1493;
+    color:white;
+    transition:.3s;
+}
+
+.action-grid button:hover{
+    background:#d60075;
+}
+
+table{
+    width:100%;
+    background:white;
+    margin-top:20px;
+    border-collapse:collapse;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+th{
+    background:#ff1493;
+    color:white;
+}
+
+th,
+td{
+    padding:16px;
+    text-align:center;
+    border-bottom:1px solid #eee;
+}
+
+.placed{
+    color:orange;
+    font-weight:bold;
+}
+
+.shipped{
+    color:blue;
+    font-weight:bold;
+}
+
+.delivered{
+    color:green;
+    font-weight:bold;
+}
